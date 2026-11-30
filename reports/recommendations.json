@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "stock_id": "2618",
+    "stock_name": "长荣航",
+    "analysis_date": "2026-11-30",
+    "entry_price": 49.95,
+    "target_price": 52.95,
+    "stop_loss": 47.95,
+    "rr_ratio": 1.5,
+    "holding_days": 3,
+    "confidence": "HIGH",
+    "score": 76.3,
+    "reason": "Supertrend多头 + 突破 + MACD转正",
+    "potential_profit_pct": 6.01,
+    "potential_loss_pct": 4.0
+  },
+  {
+    "stock_id": "2412",
+    "stock_name": "中华电",
+    "analysis_date": "2026-11-30",
+    "entry_price": 165.0,
+    "target_price": 172.5,
+    "stop_loss": 160.0,
+    "rr_ratio": 1.5,
+    "holding_days": 3,
+    "confidence": "MEDIUM",
+    "score": 67.8,
+    "reason": "Supertrend多头",
+    "potential_profit_pct": 4.55,
+    "potential_loss_pct": 3.03
+  },
+  {
+    "stock_id": "3661",
+    "stock_name": "世芯KY",
+    "analysis_date": "2026-11-30",
+    "entry_price": 3950.0,
+    "target_price": 4187.0,
+    "stop_loss": 3792.0,
+    "rr_ratio": 1.5,
+    "holding_days": 3,
+    "confidence": "MEDIUM",
+    "score": 59.8,
+    "reason": "Supertrend多头 + MACD转正",
+    "potential_profit_pct": 6.0,
+    "potential_loss_pct": 4.0
+  }
+]
