@@ -2398,5 +2398,35 @@
     "status": "hit_stop",
     "result_price": 44.85,
     "pnl_pct": -6.37
+  },
+  {
+    "stock_id": "2412",
+    "stock_name": "中华电",
+    "date": "2026-12-14",
+    "entry_price": 169.0,
+    "target_price": 179.14,
+    "stop_loss": 162.24,
+    "rr_ratio": 1.5,
+    "holding_days": 3,
+    "confidence": "MEDIUM",
+    "reason": "Supertrend多头 + MACD转正",
+    "status": "pending",
+    "result_price": null,
+    "pnl_pct": null
+  },
+  {
+    "stock_id": "3661",
+    "stock_name": "世芯KY",
+    "date": "2026-12-14",
+    "entry_price": 4040.0,
+    "target_price": 4282.4,
+    "stop_loss": 3878.4,
+    "rr_ratio": 1.5,
+    "holding_days": 3,
+    "confidence": "MEDIUM",
+    "reason": "Supertrend多头 + MACD转正",
+    "status": "pending",
+    "result_price": null,
+    "pnl_pct": null
   }
 ]
