@@ -1,9 +1,9 @@
 {
   "total": 164,
-  "resolved": 161,
-  "pending": 3,
-  "wr": 43.5,
+  "resolved": 162,
+  "pending": 2,
+  "wr": 43.2,
   "avg_win": 7.45,
-  "avg_loss": -5.56,
+  "avg_loss": -5.57,
   "pf": 1.34
 }
